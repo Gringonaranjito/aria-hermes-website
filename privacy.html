@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy — A.R.I.A. Hermes Workspace</title><style>body{font:16px/1.7 system-ui,sans-serif;max-width:780px;margin:3rem auto;padding:0 1.25rem;color:#18243a}a{color:#075baf}</style></head><body>
+<h1>Privacy Policy — A.R.I.A. Hermes Workspace</h1><p><strong>Last updated:</strong> December 3, 2026</p>
+<p>This page describes the intended behavior of a privately operated personal assistant integration. The Google-connected features remain in development and are not yet authorized for real accounts. The policy must be reviewed against the deployed implementation before connecting any accounts.</p>
+<h2>Data requested</h2>
+<p>For accounts individually approved by the operator, the planned integration requests read-only access to Gmail messages and threads, and, where separately enabled, Google Calendar lists and events. The app also requests the minimal account identity information needed to distinguish accounts. It does not request permission to send, edit, or delete Gmail messages or modify calendar events.</p>
+<h2>Purpose of use</h2>
+<p>Data is used to display, search, and summarize the operator's own messages and calendar entries and to create a combined calendar view. Only explicitly included calendars are intended to appear in that view. Google API scopes are account-wide, so the application must enforce its own calendar selection filter.</p>
+<h2>Storage and security</h2>
+<p>The planned deployment stores per-account OAuth credentials locally on the operator's Windows computer, encrypted using Windows Data Protection API (DPAPI), with access controls. Limited local metadata and cache data may be used for the requested functions. Security and credential handling will be validated again before any real accounts are connected.</p>
+<h2>Sharing and AI processing</h2>
+<p>The planned adapter communicates with Google's APIs to retrieve authorized data. It is not intended to sell Google user data or share it for advertising. No remote AI processing of Gmail or Calendar content is approved as part of the initial deployment. If remote processing is introduced later, this policy and the relevant consent and security review must be updated before that feature is used. This public website does not receive mailbox or calendar contents.</p>
+<h2>Retention and revocation</h2>
+<p>Access lasts only while the operator maintains an account connection. The operator should be able to disconnect an account and delete the corresponding local credentials and cache once these functions are verified in the deployment. Google account access can also be revoked through the Google Account permissions page. Technical backups may require separate cleanup under the operator's control.</p>
+<h2>Scope of this policy</h2>
+<p>This policy covers the proposed Hermes Gmail/Calendar adapter, not the separate Google Nest, Home Assistant, or other unrelated integrations. Because the adapter is not yet live, the statements above describe planned behavior rather than a guarantee of a deployed service.</p>
+<p><a href="./">Return to A.R.I.A. Hermes Workspace</a></p>
+</body></html>
